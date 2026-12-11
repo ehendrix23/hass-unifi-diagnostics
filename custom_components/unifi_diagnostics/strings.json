@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "UniFi Diagnostics",
+        "description": "Use an existing loaded UniFi Network integration. No new connection or credentials are needed.",
+        "data": {"source_entry": "UniFi Network integration"}
+      }
+    },
+    "error": {"source_unavailable": "The selected UniFi integration is no longer loaded."},
+    "abort": {"no_unifi": "No loaded UniFi Network integration was found.", "already_configured": "Diagnostics already configured for this UniFi integration."}
+  }
+}

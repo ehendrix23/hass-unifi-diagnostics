@@ -1,0 +1,17 @@
+{
+  "domain": "unifi_diagnostics",
+  "name": "UniFi Diagnostics",
+  "version": "0.1.0b1",
+  "config_flow": true,
+  "dependencies": [
+    "unifi"
+  ],
+  "iot_class": "local_push",
+  "integration_type": "service",
+  "codeowners": [
+    "@ehendrix23"
+  ],
+  "requirements": [],
+  "documentation": "https://github.com/ehendrix23/hass-unifi-diagnostics",
+  "issue_tracker": "https://github.com/ehendrix23/hass-unifi-diagnostics/issues"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "UniFi Diagnostics",
+  "homeassistant": "2026.12.2",
+  "hide_default_branch": true,
+  "render_readme": true
+}
